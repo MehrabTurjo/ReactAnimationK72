@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: lasssa;
+  src: url('./assets/Lausanne-500.woff2');
+}
+
+
+body{
+  background-color: #111;
+}
